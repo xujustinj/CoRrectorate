@@ -1,0 +1,14 @@
+{
+  "name": "correctorate",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Quality-of-life improvements for Call of Roma",
+  "packageManager": "pnpm@10.32.0",
+  "scripts": {
+    "format": "prettier --write .",
+    "format:original": "prettier --write --ignore-path /dev/null 'original/'"
+  },
+  "devDependencies": {
+    "prettier": "^3.0.0"
+  }
+}

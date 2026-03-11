@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Correctorate",
+  "version": "0.1.0",
+  "description": "Quality-of-life improvements for Call of Roma",
+  "content_scripts": [
+    {
+      "matches": ["*://*.callofroma.com/*", "*://*.r2games.com/*"],
+      "js": [
+        "content.js",
+        "patches/castle4.js",
+        "patches/cliff.js",
+        "patches/hide-quest-float.js",
+        "patches/zodiac-position.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN",
+      "all_frames": true
+    }
+  ]
+}

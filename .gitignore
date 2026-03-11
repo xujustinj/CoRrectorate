@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Game source copies (reference material, not ours)
+original/
+
+# Nix / direnv
+.direnv/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+*.swp
+*.swo
+*~
