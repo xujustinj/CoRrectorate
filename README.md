@@ -1,6 +1,6 @@
 # **CoR**rectorate
 
-**CoR**rectorate is a free open-source Chromium browser extension that enhances the ancient browser game [Call of Roma](https://www.callofroma.com/), which was originally developed for Flash but has since been revived as CoR II for HTML (via Egret Engine).
+**CoR**rectorate is a free open-source Chromium browser extension that enhances the ancient browser game [Call of Roma](https://www.callofroma.com/), which was originally developed for Flash but has since been revived as CoR II for HTML (via Egret Engine), hosted by Game Hollywood.
 It provides quality-of-life improvements to the game to make it more playable for the small community of players who still love it.
 
 ## Installation
@@ -31,3 +31,10 @@ Most of the patches have no overhead other than their initial execution when the
 ### Visual Enhancements
 
 - **`hide-quest-float`**: Hides the floating throbbing indicator that annoyingly reminds you that you have unaccepted quest rewards.
+
+## Disclaimer
+
+**CoR**rectorate is released under the [MIT license](./LICENSE).
+Although there is no indication within the [terms](https://www.callofroma.com/terms.do) of Call of Roma that this kind of extension would be disallowed, we provide no warranties for any consequences arising from its use.
+
+Last updated 2026-03-10.
