@@ -26,6 +26,7 @@ Most of the patches have no overhead other than their initial execution when the
 
 - **`castle4`**: Brings back the castle sprite for level 4 cities.
 - **`cliff`**: Brings back the cliff sprite for level 9 and 10 deserts.
+- **`market-orders`**: Fixes the buy order list in the Market showing sell orders.
 - **`tax-rate`**: Fixes the tax rate in the resource bar always displaying 20% instead of the actual value.
 - **`zodiac-position`**: Shifts the Zodiac Ceremony button down slightly so it's not floating above the UI.
 

@@ -11,6 +11,7 @@
         "patches/castle4.js",
         "patches/cliff.js",
         "patches/hide-quest-float.js",
+        "patches/market-orders.js",
         "patches/tax-rate.js",
         "patches/zodiac-position.js"
       ],
