@@ -20,12 +20,13 @@ Most of the patches have no overhead other than their initial execution when the
 
 ## **CoR**rections
 
-4 and counting!
+5 and counting!
 
 ### Bug Fixes
 
 - **`castle4`**: Brings back the castle sprite for level 4 cities.
 - **`cliff`**: Brings back the cliff sprite for level 9 and 10 deserts.
+- **`tax-rate`**: Fixes the tax rate in the resource bar always displaying 20% instead of the actual value.
 - **`zodiac-position`**: Shifts the Zodiac Ceremony button down slightly so it's not floating above the UI.
 
 ### Visual Enhancements
